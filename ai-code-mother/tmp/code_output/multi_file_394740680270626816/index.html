@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>个人博客 | 简洁 · 现代 · 专业</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📝</text></svg>">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <div class="logo">
+                    <h1>📝 个人博客</h1>
+                </div>
+                <button class="menu-toggle" aria-label="菜单">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="nav-menu">
+                    <li><a href="#home" class="nav-link active">首页</a></li>
+                    <li><a href="#articles" class="nav-link">文章</a></li>
+                    <li><a href="#categories" class="nav-link">分类</a></li>
+                    <li><a href="#about" class="nav-link">关于我</a></li>
+                </ul>
+                <div class="search-container">
+                    <input type="text" id="search-input" placeholder="搜索文章...">
+                    <button id="search-btn">🔍</button>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- 主要内容区域 -->
+    <main class="main-content">
+        <div class="container">
+            <!-- 首页内容 -->
+            <section id="home" class="page active">
+                <div class="hero">
+                    <h2>欢迎来到我的博客</h2>
+                    <p>分享技术、思考和生活中的点滴</p>
+                </div>
+                
+                <div class="content-grid">
+                    <!-- 最新文章 -->
+                    <section class="section">
+                        <h3 class="section-title">📰 最新文章</h3>
+                        <div class="articles-grid" id="latest-articles">
+                            <!-- 最新文章将通过JS动态加载 -->
+                        </div>
+                    </section>
+                    
+                    <!-- 热门推荐 -->
+                    <section class="section">
+                        <h3 class="section-title">🔥 热门推荐</h3>
+                        <div class="articles-grid" id="popular-articles">
+                            <!-- 热门文章将通过JS动态加载 -->
+                        </div>
+                    </section>
+                </div>
+            </section>
+
+            <!-- 文章列表页 -->
+            <section id="articles" class="page">
+                <div class="page-header">
+                    <h2>所有文章</h2>
+                    <div class="filter-controls">
+                        <select id="category-filter">
+                            <option value="">所有分类</option>
+                        </select>
+                        <select id="sort-by">
+                            <option value="date">按日期排序</option>
+                            <option value="popularity">按热度排序</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="articles-list" id="all-articles">
+                    <!-- 所有文章将通过JS动态加载 -->
+                </div>
+            </section>
+
+            <!-- 分类标签页 -->
+            <section id="categories" class="page">
+                <div class="page-header">
+                    <h2>文章分类</h2>
+                </div>
+                <div class="categories-grid" id="categories-container">
+                    <!-- 分类将通过JS动态加载 -->
+                </div>
+            </section>
+
+            <!-- 关于我页面 -->
+            <section id="about" class="page">
+                <div class="about-content">
+                    <div class="about-header">
+                        <img src="https://picsum.photos/200/200?random=1" alt="个人头像" class="profile-img">
+                        <div class="profile-info">
+                            <h2>关于我</h2>
+                            <p class="tagline">前端开发者 & 技术博主</p>
+                        </div>
+                    </div>
+                    
+                    <div class="about-details">
+                        <h3>👋 自我介绍</h3>
+                        <p>我是一名热爱技术的前端开发者，专注于现代Web技术。喜欢分享学习心得和技术实践，希望通过这个博客记录和分享我的技术旅程。</p>
+                        
+                        <h3>💼 专业技能</h3>
+                        <ul class="skills-list">
+                            <li>HTML5 / CSS3 / JavaScript</li>
+                            <li>React / Vue.js</li>
+                            <li>响应式设计</li>
+                            <li>性能优化</li>
+                            <li>Git 工作流</li>
+                        </ul>
+                        
+                        <h3>📫 联系我</h3>
+                        <p>邮箱: example@blog.com</p>
+                        <p>GitHub: github.com/username</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 文章详情页（动态加载） -->
+            <section id="article-detail" class="page">
+                <!-- 文章详情将通过JS动态加载 -->
+            </section>
+        </div>
+    </main>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 个人博客. 保留所有权利.</p>
+            <p>简洁 · 现代 · 专业</p>
+        </div>
+    </footer>
+
+    <!-- 评论模态框 -->
+    <div class="modal" id="comment-modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h3>发表评论</h3>
+            <form id="comment-form">
+                <div class="form-group">
+                    <input type="text" id="comment-name" placeholder="您的姓名" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" id="comment-email" placeholder="您的邮箱">
+                </div>
+                <div class="form-group">
+                    <textarea id="comment-content" placeholder="请输入您的评论..." rows="5" required></textarea>
+                </div>
+                <button type="submit" class="btn">提交评论</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

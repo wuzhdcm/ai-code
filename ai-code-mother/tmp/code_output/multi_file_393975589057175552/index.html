@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的个人博客 | 分享技术与生活</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="#">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <div class="logo">
+                    <a href="#">我的博客</a>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="#home" class="active">首页</a></li>
+                    <li><a href="#articles">文章</a></li>
+                    <li><a href="#about">关于</a></li>
+                    <li><a href="#contact">联系</a></li>
+                </ul>
+                <div class="theme-toggle">
+                    <button id="themeToggle" aria-label="切换主题">
+                        <span class="theme-icon">🌙</span>
+                    </button>
+                </div>
+                <div class="mobile-menu-btn">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- 主要内容区域 -->
+    <main class="main-content">
+        <div class="container">
+            <!-- 欢迎横幅 -->
+            <section class="hero" id="home">
+                <div class="hero-content">
+                    <h1>欢迎来到我的个人博客</h1>
+                    <p>在这里，我分享关于技术、编程、设计以及日常生活的思考与见解。</p>
+                    <a href="#articles" class="btn">浏览文章</a>
+                </div>
+                <div class="hero-image">
+                    <img src="https://picsum.photos/800/500?random=1" alt="博客横幅图片">
+                </div>
+            </section>
+
+            <div class="content-wrapper">
+                <!-- 文章列表 -->
+                <section class="articles-section" id="articles">
+                    <h2 class="section-title">最新文章</h2>
+                    <div class="articles-grid">
+                        <!-- 文章卡片 1 -->
+                        <article class="article-card">
+                            <div class="article-image">
+                                <img src="https://picsum.photos/400/250?random=2" alt="文章封面">
+                                <span class="article-category">技术</span>
+                            </div>
+                            <div class="article-content">
+                                <h3 class="article-title">深入理解JavaScript闭包</h3>
+                                <p class="article-excerpt">闭包是JavaScript中一个强大且重要的概念。本文将深入探讨闭包的工作原理、使用场景以及常见陷阱。</p>
+                                <div class="article-meta">
+                                    <span class="article-date">2023年10月15日</span>
+                                    <span class="article-read-time">阅读时间: 8分钟</span>
+                                </div>
+                                <a href="#" class="read-more">阅读全文 →</a>
+                            </div>
+                        </article>
+
+                        <!-- 文章卡片 2 -->
+                        <article class="article-card">
+                            <div class="article-image">
+                                <img src="https://picsum.photos/400/250?random=3" alt="文章封面">
+                                <span class="article-category">设计</span>
+                            </div>
+                            <div class="article-content">
+                                <h3 class="article-title">响应式设计的最佳实践</h3>
+                                <p class="article-excerpt">在移动设备普及的今天，响应式设计已成为网站开发的基本要求。本文将分享一些实用的响应式设计技巧。</p>
+                                <div class="article-meta">
+                                    <span class="article-date">2023年10月10日</span>
+                                    <span class="article-read-time">阅读时间: 6分钟</span>
+                                </div>
+                                <a href="#" class="read-more">阅读全文 →</a>
+                            </div>
+                        </article>
+
+                        <!-- 文章卡片 3 -->
+                        <article class="article-card">
+                            <div class="article-image">
+                                <img src="https://picsum.photos/400/250?random=4" alt="文章封面">
+                                <span class="article-category">生活</span>
+                            </div>
+                            <div class="article-content">
+                                <h3 class="article-title">高效远程工作的技巧</h3>
+                                <p class="article-excerpt">远程工作已成为新常态。本文将分享我多年来远程工作的经验，帮助你提高工作效率和生活质量。</p>
+                                <div class="article-meta">
+                                    <span class="article-date">2023年10月5日</span>
+                                    <span class="article-read-time">阅读时间: 10分钟</span>
+                                </div>
+                                <a href="#" class="read-more">阅读全文 →</a>
+                            </div>
+                        </article>
+
+                        <!-- 文章卡片 4 -->
+                        <article class="article-card">
+                            <div class="article-image">
+                                <img src="https://picsum.photos/400/250?random=5" alt="文章封面">
+                                <span class="article-category">技术</span>
+                            </div>
+                            <div class="article-content">
+                                <h3 class="article-title">CSS Grid布局完全指南</h3>
+                                <p class="article-excerpt">CSS Grid是强大的二维布局系统。本文将详细介绍Grid的基本概念、属性和实际应用示例。</p>
+                                <div class="article-meta">
+                                    <span class="article-date">2023年9月28日</span>
+                                    <span class="article-read-time">阅读时间: 12分钟</span>
+                                </div>
+                                <a href="#" class="read-more">阅读全文 →</a>
+                            </div>
+                        </article>
+                    </div>
+                </section>
+
+                <!-- 侧边栏 -->
+                <aside class="sidebar">
+                    <!-- 关于我 -->
+                    <div class="sidebar-widget" id="about">
+                        <h3 class="widget-title">关于我</h3>
+                        <div class="about-content">
+                            <div class="about-image">
+                                <img src="https://picsum.photos/150/150?random=6" alt="作者头像">
+                            </div>
+                            <p>我是一名全栈开发者，热爱技术、写作和分享。在这个博客中，我记录学习过程中的思考和经验。</p>
+                        </div>
+                    </div>
+
+                    <!-- 分类 -->
+                    <div class="sidebar-widget">
+                        <h3 class="widget-title">文章分类</h3>
+                        <ul class="categories">
+                            <li><a href="#">技术 <span class="category-count">12</span></a></li>
+                            <li><a href="#">设计 <span class="category-count">8</span></a></li>
+                            <li><a href="#">生活 <span class="category-count">5</span></a></li>
+                            <li><a href="#">旅行 <span class="category-count">3</span></a></li>
+                            <li><a href="#">读书 <span class="category-count">7</span></a></li>
+                        </ul>
+                    </div>
+
+                    <!-- 热门文章 -->
+                    <div class="sidebar-widget">
+                        <h3 class="widget-title">热门文章</h3>
+                        <ul class="popular-posts">
+                            <li>
+                                <a href="#">Vue.js 3.0 新特性解析</a>
+                                <span class="post-date">2023年9月20日</span>
+                            </li>
+                            <li>
+                                <a href="#">如何提高代码可读性</a>
+                                <span class="post-date">2023年9月15日</span>
+                            </li>
+                            <li>
+                                <a href="#">2023年前端发展趋势</a>
+                                <span class="post-date">2023年9月10日</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- 订阅表单 -->
+                    <div class="sidebar-widget" id="contact">
+                        <h3 class="widget-title">订阅更新</h3>
+                        <p>订阅我的博客，获取最新文章通知。</p>
+                        <form class="subscribe-form" id="subscribeForm">
+                            <input type="email" id="emailInput" placeholder="输入您的邮箱" required>
+                            <button type="submit" class="btn">订阅</button>
+                            <div class="form-message" id="formMessage"></div>
+                        </form>
+                    </div>
+                </aside>
+            </div>
+        </div>
+    </main>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <a href="#">我的博客</a>
+                    <p>分享知识与见解，记录成长与思考。</p>
+                </div>
+                <div class="footer-links">
+                    <h4>快速链接</h4>
+                    <ul>
+                        <li><a href="#home">首页</a></li>
+                        <li><a href="#articles">文章</a></li>
+                        <li><a href="#about">关于</a></li>
+                        <li><a href="#contact">联系</a></li>
+                    </ul>
+                </div>
+                <div class="footer-social">
+                    <h4>关注我</h4>
+                    <div class="social-icons">
+                        <a href="#" aria-label="GitHub">GitHub</a>
+                        <a href="#" aria-label="Twitter">Twitter</a>
+                        <a href="#" aria-label="LinkedIn">LinkedIn</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 我的个人博客. 保留所有权利.</p>
+                <p>本博客由纯HTML、CSS和JavaScript构建</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 返回顶部按钮 -->
+    <button id="backToTop" class="back-to-top" aria-label="返回顶部">↑</button>
+
+    <script src="script.js"></script>
+</body>
+</html>
